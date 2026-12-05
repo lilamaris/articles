@@ -1,3 +1,8 @@
+---
+published: 2026-06-12
+draft: "true"
+---
+
 ## 개요
 
 단축 URL 도메인을 바탕으로 Java 및 Spring Boot 스택을 사용하는 프로젝트를 진행합니다.
