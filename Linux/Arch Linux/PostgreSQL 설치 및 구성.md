@@ -1,3 +1,7 @@
+---
+published: 2026-09-14
+---
+
 # 설치
 
 `postgresql` 패키지는 `Extra` 레포지토리에 있다

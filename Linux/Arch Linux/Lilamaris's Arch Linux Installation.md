@@ -1,3 +1,7 @@
+---
+published: 2026-11-16
+draft: true
+---
 
 Boot manager: systemd-boot
 Boot validation: Secure Boot + sbctl
